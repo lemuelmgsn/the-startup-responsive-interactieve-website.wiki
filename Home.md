@@ -1,5 +1,7 @@
 Welcome to the the-startup-responsive-interactieve-website wiki!
 
+# Development Life Cycle:
+
 [Analyseren🔎](https://github.com/lemuelmgsn/the-startup-responsive-interactieve-website/wiki/1.-Analyseren-%F0%9F%94%8E)
 
 [Ontwerpen📝](https://github.com/lemuelmgsn/the-startup-responsive-interactieve-website/wiki/2.-Ontwerpen-%F0%9F%93%9D)
