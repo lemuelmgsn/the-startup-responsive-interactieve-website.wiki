@@ -10,4 +10,4 @@ Zorg ervoor dat je class names en comments in 1 taal worden geschreven (Engels).
 
 ### Zelf proberen
 
-Begin zelf eerst met kleine stapjes bouwen om naar een groot iets te komen in plaats van het "overnemen" van andermans code en het aan te passen om het werkend te maken/krijgen. (javascript)
+Begin zelf eerst met kleine stapjes bouwen om naar een groot iets te komen in plaats van het "overnemen" van een codevoorbeeld en het aan te passen om het werkend te maken/krijgen. (javascript)
